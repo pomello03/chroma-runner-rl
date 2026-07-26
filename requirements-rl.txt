@@ -1,0 +1,4 @@
+# Dipendenze opzionali per l'adapter Gymnasium di Chroma Runner.
+# Il gioco base resta eseguibile installando solo requirements.txt.
+numpy>=1.24
+gymnasium>=0.29

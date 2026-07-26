@@ -1,0 +1,8 @@
+# Dipendenze runtime di Chroma Runner.
+# L'unica libreria esterna e` Pygame; tutto il resto usa la libreria standard
+# di Python 3.10+ (json, sqlite3, hashlib, hmac, secrets, enum, dataclasses...).
+#
+# Su alcune distribuzioni Linux con Python molto recente puo` essere necessario
+# usare la variante "community edition" (pygame-ce), pienamente compatibile:
+#   pip install pygame-ce
+pygame-ce>=2.1

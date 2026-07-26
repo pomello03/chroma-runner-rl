@@ -1,0 +1,37 @@
+# Artefatti runtime generati dal gioco
+data/*.json
+data/*.db
+data/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Ambienti virtuali
+.venv/
+venv/
+
+# File di sistema / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Output locali di analisi/build
+graphify-out/
+tmp/
+output/
+
+# Dati locali e materiale non destinato alla repository pubblica
+/data/
+/*.db
+/record.json
+*.lnk
+*.pdf
+/BONINOFRANCESCO.pdf
+/AGENTS.md
+/CLAUDE.md
+/docs/guida_progetto.md
+/docs/genera_documentazione.py
+/docs/genera_screenshot.py

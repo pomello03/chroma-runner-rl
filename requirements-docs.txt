@@ -1,0 +1,3 @@
+# Dipendenze usate solo per rigenerare la documentazione PDF e gli screenshot.
+fpdf2>=2.7
+Pillow>=9.0
